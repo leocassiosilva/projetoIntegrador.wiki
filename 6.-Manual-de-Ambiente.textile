@@ -1,5 +1,6 @@
 ### 1. Baixar o projeto
 ### 2. Criar maquina virtual no projeto 
 * Windows
+
 Comando 
 `python -m venv venv` 
